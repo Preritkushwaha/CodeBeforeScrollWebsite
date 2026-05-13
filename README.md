@@ -1,7 +1,5 @@
 # CodeBeforeScroll
 
-![CodeBeforeScroll Hero Image](./public/assets/images/screenshot-2.jpeg)
-
 **CodeBeforeScroll** is a sleek, modern landing page for an upcoming Android application that helps you stay productive by blocking distracting social media apps until you solve a LeetCode problem!
 
 ## 🔗 Live Demo
