@@ -3,7 +3,7 @@
 **CodeBeforeScroll** is a sleek, modern landing page for an upcoming Android application that helps you stay productive by blocking distracting social media apps until you solve a LeetCode problem!
 
 ## 🔗 Live Demo
-**[Live Link Here]** *(Replace this with your deployed URL)*
+**https://code-before-scroll.vercel.app/**
 
 ## Features
 - **App Blocking:** Prevent access to time-consuming apps like Instagram, YouTube, and WhatsApp.
